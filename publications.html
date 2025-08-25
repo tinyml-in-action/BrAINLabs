@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Publications - GMLG Lugano</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <div class="logo">🔬</div>
+                <span>GMLG Lugano</span>
+            </div>
+            <button class="nav-toggle" id="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">About</a>
+                <a href="people.html" class="nav-link">People</a>
+                <a href="publications.html" class="nav-link active">Publications</a>
+                <a href="opensource.html" class="nav-link">Open source</a>
+                <a href="activity.html" class="nav-link">Activities</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <div class="container">
+            <h1>Publications & News</h1>
+            <p>Latest research publications and group updates</p>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <section class="news-section">
+            <div class="container">
+                <h2>Latest News</h2>
+                <div class="news-timeline">
+                    <div class="news-item">
+                        <div class="news-date">Jan 2025</div>
+                        <div class="news-content">
+                            <h3>Two new preprints about our latest research!</h3>
+                            <p><strong>PeakWeather:</strong> MeteoSwiss Weather Station Measurements for Spatiotemporal Deep Learning (Zambon et al.) and <strong>Over-squashing in Spatiotemporal Graph Neural Networks</strong> (Marisca et al.). Check them out!</p>
+                            <div class="news-links">
+                                <a href="#" class="btn btn-small">View Preprints</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="news-item">
+                        <div class="news-date">Jun 2025</div>
+                        <div class="news-content">
+                            <h3>MeteoSwiss Collaboration</h3>
+                            <p>In collaboration with <strong>MeteoSwiss</strong>, we have released <strong>PeakWeather</strong> - a high-resolution benchmark dataset for spatiotemporal weather modeling from ground measurements. Check it out on <a href="#" class="link">Hugging Face</a>!</p>
+                            <div class="news-links">
+                                <a href="#" class="btn btn-small">Dataset</a>
+                                <a href="#" class="btn btn-small btn-secondary">Paper</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="news-item">
+                        <div class="news-date">Jun 2025</div>
+                        <div class="news-content">
+                            <h3>ACM Computing Surveys Acceptance</h3>
+                            <p>Our paper <strong>Graph Deep Learning for Time Series Forecasting</strong> (Cini et al.) has been accepted to <strong>ACM Computing Surveys</strong>!</p>
+                            <div class="news-links">
+                                <a href="#" class="btn btn-small">Read Paper</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="news-item">
+                        <div class="news-date">May 2025</div>
+                        <div class="news-content">
+                            <h3>ICML 2025 Acceptances</h3>
+                            <p>Our papers <strong>Learning Latent Graph Structures and their Uncertainty</strong> (Manenti et al.) and <strong>Relational Conformal Prediction for Correlated Time Series</strong> (Cini et al.) have been accepted at <strong>ICML 2025</strong>!</p>
+                            <div class="news-links">
+                                <a href="#" class="btn btn-small">View Papers</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="news-item">
+                        <div class="news-date">Mar 2025</div>
+                        <div class="news-content">
+                            <h3>RLC 2025 Workshop</h3>
+                            <p>Our workshop <strong>Inductive Biases in Reinforcement Learning (IBRL)</strong> has been accepted to RLC 2025! Consider submitting your work.</p>
+                            <div class="news-links">
+                                <a href="#" class="btn btn-small">Workshop Info</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="publications-section">
+            <div class="container">
+                <h2>Recent Publications</h2>
+                
+                <div class="publication-filters">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="2025">2025</button>
+                    <button class="filter-btn" data-filter="graph">Graph ML</button>
+                    <button class="filter-btn" data-filter="temporal">Time Series</button>
+                    <button class="filter-btn" data-filter="rl">Reinforcement Learning</button>
+                </div>
+
+                <div class="publications-grid">
+                    <article class="publication-card" data-year="2025" data-category="graph temporal">
+                        <div class="publication-header">
+                            <span class="publication-type">Preprint</span>
+                            <span class="publication-year">2025</span>
+                        </div>
+                        <h3>PeakWeather: MeteoSwiss Weather Station Measurements for Spatiotemporal Deep Learning</h3>
+                        <p class="publication-authors">L. Zambon, C. Alippi</p>
+                        <p class="publication-description">A comprehensive dataset of Swiss weather measurements designed for spatiotemporal machine learning research.</p>
+                        <div class="publication-links">
+                            <a href="#" class="btn btn-small">Paper</a>
+                            <a href="#" class="btn btn-small btn-secondary">Dataset</a>
+                            <a href="#" class="btn btn-small btn-secondary">Code</a>
+                        </div>
+                    </article>
+
+                    <article class="publication-card" data-year="2025" data-category="graph">
+                        <div class="publication-header">
+                            <span class="publication-type">Preprint</span>
+                            <span class="publication-year">2025</span>
+                        </div>
+                        <h3>Over-squashing in Spatiotemporal Graph Neural Networks</h3>
+                        <p class="publication-authors">C. Marisca, A. Rossi, C. Alippi</p>
+                        <p class="publication-description">Analysis of information bottlenecks in spatiotemporal graph neural networks and proposed solutions.</p>
+                        <div class="publication-links">
+                            <a href="#" class="btn btn-small">Paper</a>
+                            <a href="#" class="btn btn-small btn-secondary">Code</a>
+                        </div>
+                    </article>
+
+                    <article class="publication-card" data-year="2025" data-category="temporal">
+                        <div class="publication-header">
+                            <span class="publication-type">ACM Computing Surveys</span>
+                            <span class="publication-year">2025</span>
+                        </div>
+                        <h3>Graph Deep Learning for Time Series Forecasting</h3>
+                        <p class="publication-authors">
